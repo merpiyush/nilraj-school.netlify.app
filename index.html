@@ -1,0 +1,1674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nilraj School - Rajkot | CBSE & Gujarati Medium</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Noto+Sans+Gujarati:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* ===== RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+        }
+
+        html { 
+            scroll-behavior: smooth; 
+        }
+
+        body {
+            background-color: #f4f7fc;
+            color: #1a1a1a;
+            line-height: 1.6;
+            overflow-x: hidden;
+            padding-top: 70px;
+        }
+
+        .container { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding: 0 20px; 
+        }
+
+        /* ===== FIXED NAVBAR ===== */
+        .nav-bar {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            padding: 0;
+            position: fixed; 
+            top: 0; 
+            left: 0;
+            right: 0;
+            z-index: 9999; 
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            height: 70px;
+            display: flex;
+            align-items: center;
+            border-bottom: 3px solid #ffd700;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            height: 100%;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-logo i {
+            font-size: 2rem;
+            color: #ffd700;
+            background: rgba(255, 255, 255, 0.1);
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .nav-logo:hover i {
+            transform: scale(1.1);
+            background: #ffd700;
+            color: #1e3c72;
+        }
+
+        .nav-logo span {
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: white;
+            letter-spacing: 1px;
+        }
+
+        .nav-logo span small {
+            font-size: 0.8rem;
+            color: #ffd700;
+            font-weight: 400;
+            display: block;
+            line-height: 1.2;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 5px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 8px 16px;
+            border-radius: 40px;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: transparent;
+            border: 2px solid transparent;
+        }
+
+        .nav-links a i {
+            color: #ffd700;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background: #ffd700;
+            color: #1e3c72;
+            transform: translateY(-2px);
+        }
+
+        .nav-links a:hover i {
+            color: #1e3c72;
+        }
+
+        .nav-links a.active {
+            background: #ffd700;
+            color: #1e3c72;
+            border: 2px solid white;
+        }
+
+        .nav-links a.active i {
+            color: #1e3c72;
+        }
+
+        .nav-contact {
+            background: rgba(255, 215, 0, 0.2);
+            border: 2px solid #ffd700 !important;
+        }
+
+        .nav-contact:hover {
+            background: #ffd700 !important;
+            border-color: white !important;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 100px 0 60px;
+            text-align: center;
+            position: relative;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+            margin-top: 0;
+        }
+
+        header h1 { 
+            font-size: 3.5rem; 
+            font-weight: 800; 
+            margin-bottom: 10px; 
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        header .gujarati { 
+            font-size: 2rem; 
+            margin-bottom: 20px; 
+            font-family: 'Noto Sans Gujarati', sans-serif; 
+        }
+
+        .header-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: 0.3s;
+        }
+        .header-badge:hover { 
+            transform: scale(1.05); 
+            background: #ffd700; 
+            color: #1e3c72; 
+        }
+
+        .live-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            margin-top: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+            color: #1a1a1a;
+            font-weight: 600;
+        }
+
+        .pulse {
+            width: 12px; 
+            height: 12px; 
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(46, 125, 50, 0.7); }
+            50% { transform: scale(1.1); opacity: 0.7; box-shadow: 0 0 0 8px rgba(46, 125, 50, 0); }
+            100% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(46, 125, 50, 0); }
+        }
+
+        /* ===== INFO GRID ===== */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin: 40px 0 40px;
+            position: relative; 
+            z-index: 10;
+        }
+
+        .info-card {
+            background: white; 
+            padding: 30px 20px;
+            border-radius: 20px; 
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08); 
+            transition: all 0.3s ease;
+            border: 1px solid rgba(30, 60, 114, 0.05);
+        }
+        .info-card:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 20px 40px rgba(30, 60, 114, 0.15); 
+            border-bottom: 3px solid #ffd700; 
+        }
+        .info-card i { 
+            font-size: 2.5rem; 
+            background: linear-gradient(135deg, #1e3c72, #2a5298); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+            margin-bottom: 15px; 
+        }
+        .info-card h3 { 
+            font-size: 1.2rem; 
+            margin-bottom: 8px; 
+            color: #1e3c72; 
+        }
+
+        /* ===== TIMING SECTION ===== */
+        .section-title {
+            text-align: center; 
+            font-size: 2.2rem; 
+            color: #1e3c72;
+            margin: 60px 0 40px; 
+            position: relative;
+            font-weight: 700;
+        }
+        .section-title::after {
+            content: ''; 
+            position: absolute; 
+            bottom: -10px; 
+            left: 50%;
+            transform: translateX(-50%); 
+            width: 80px; 
+            height: 4px;
+            background: #ffd700; 
+            border-radius: 2px;
+        }
+
+        .timing-section { 
+            background: white; 
+            border-radius: 20px; 
+            padding: 40px; 
+            margin: 0 0 50px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08); 
+        }
+        .timing-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+            gap: 20px; 
+        }
+        .timing-item { 
+            background: #f8fafd; 
+            padding: 25px; 
+            border-radius: 15px; 
+            text-align: center; 
+            border-left: 5px solid #1e3c72; 
+            transition: 0.3s; 
+        }
+        .timing-item.current-day { 
+            background: #e3f2fd; 
+            border-left-color: #ffd700; 
+            transform: scale(1.02); 
+        }
+        .timing-item .day { 
+            font-weight: 700; 
+            color: #1a1a1a; 
+            margin-bottom: 5px; 
+        }
+        .timing-item .time { 
+            color: #2a5298; 
+            font-weight: 600; 
+        }
+        .status-open { 
+            color: #166534; 
+            font-weight: 600; 
+        }
+        .status-closed { 
+            color: #991b1b; 
+            font-weight: 600; 
+        }
+
+        /* ===== MAP SECTION ===== */
+        .map-section { 
+            background: white; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            margin-bottom: 50px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08); 
+        }
+        .map-header { 
+            background: #f8fafd; 
+            padding: 20px 30px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            border-bottom: 1px solid #eee; 
+        }
+        .map-header h3 { 
+            color: #1e3c72; 
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .map-btn { 
+            background: #1e3c72; 
+            color: white; 
+            text-decoration: none; 
+            padding: 10px 20px; 
+            border-radius: 30px; 
+            display: flex; 
+            align-items: center; 
+            gap: 8px; 
+            transition: 0.3s; 
+        }
+        .map-btn:hover { 
+            background: #2a5298; 
+            transform: translateY(-3px);
+        }
+        .map-container iframe { 
+            width: 100%; 
+            height: 400px; 
+            border: none; 
+        }
+
+        /* ===== FACULTY SECTION ===== */
+        .faculty-section { 
+            margin-bottom: 80px; 
+            padding-top: 20px; 
+        }
+        
+        .faculty-scroll-container {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            padding: 20px 5px 30px 5px;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+        }
+        
+        .faculty-scroll-container::-webkit-scrollbar {
+            height: 8px;
+        }
+        .faculty-scroll-container::-webkit-scrollbar-track {
+            background: #e1e9f5;
+            border-radius: 10px;
+        }
+        .faculty-scroll-container::-webkit-scrollbar-thumb {
+            background: #1e3c72;
+            border-radius: 10px;
+        }
+        .faculty-scroll-container::-webkit-scrollbar-thumb:hover {
+            background: #2a5298;
+        }
+
+        .faculty-card {
+            min-width: 200px;
+            width: 200px;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: 0.3s;
+            scroll-snap-align: start;
+            cursor: pointer;
+            position: relative;
+            flex-shrink: 0;
+            border: 1px solid #eee;
+        }
+        .faculty-card:hover { 
+            transform: translateY(-8px); 
+            box-shadow: 0 20px 40px rgba(30, 60, 114, 0.15); 
+            border-color: #ffd700;
+        }
+        
+        .faculty-img-wrapper {
+            height: 200px;
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+        .faculty-card img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            transition: 0.5s; 
+        }
+        .faculty-card:hover img { transform: scale(1.1); }
+        
+        .faculty-info { 
+            padding: 15px 10px; 
+            text-align: center; 
+        }
+        .faculty-info h3 { 
+            color: #1e3c72; 
+            font-size: 1rem; 
+            margin-bottom: 3px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .faculty-info p { 
+            color: #666; 
+            font-size: 0.8rem; 
+            font-weight: 500; 
+        }
+        
+        .view-profile-overlay {
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            height: 100%;
+            background: rgba(30, 60, 114, 0.85);
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            opacity: 0; 
+            transition: 0.3s;
+        }
+        .faculty-card:hover .view-profile-overlay { opacity: 1; }
+        .view-profile-btn {
+            background: #ffd700; 
+            color: #1e3c72;
+            padding: 6px 12px; 
+            border-radius: 30px; 
+            font-weight: 600;
+            font-size: 0.8rem;
+            transform: translateY(20px); 
+            transition: 0.3s;
+        }
+        .faculty-card:hover .view-profile-btn { transform: translateY(0); }
+
+        .scroll-hint {
+            text-align: center; 
+            margin-top: 10px; 
+            color: #888; 
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        /* ===== STANDARDS ===== */
+        .standards-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); 
+            gap: 15px; 
+            margin-bottom: 50px; 
+        }
+        .standard-card { 
+            background: white; 
+            padding: 20px 10px; 
+            border-radius: 12px; 
+            text-align: center; 
+            transition: 0.3s; 
+            border: 1px solid #eee; 
+        }
+        .standard-card:hover { 
+            background: #1e3c72; 
+            color: white; 
+            transform: scale(1.05); 
+            box-shadow: 0 20px 40px rgba(30, 60, 114, 0.15);
+        }
+        .standard-card .std-number { 
+            font-size: 1.5rem; 
+            font-weight: 700; 
+            margin-bottom: 3px; 
+        }
+        .standard-card .std-label { 
+            font-size: 0.85rem; 
+            opacity: 0.8; 
+        }
+
+        /* ===== ENHANCED ACTIVITIES SECTION ===== */
+        .activities-section {
+            margin: 60px 0;
+        }
+
+        .activities-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 12px 30px;
+            border: none;
+            background: white;
+            border-radius: 40px;
+            font-weight: 600;
+            color: #1e3c72;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border: 2px solid transparent;
+        }
+
+        .tab-btn.active {
+            background: #1e3c72;
+            color: white;
+            border-color: #ffd700;
+        }
+
+        .tab-btn:hover {
+            background: #ffd700;
+            color: #1e3c72;
+            transform: translateY(-2px);
+        }
+
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .activity-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+            transition: 0.4s;
+            border: 1px solid #eee;
+            position: relative;
+        }
+
+        .activity-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(30, 60, 114, 0.2);
+            border-color: #ffd700;
+        }
+
+        .activity-media {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .activity-media img,
+        .activity-media video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+
+        .activity-card:hover .activity-media img,
+        .activity-card:hover .activity-media video {
+            transform: scale(1.1);
+        }
+
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background: #ffd700;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1e3c72;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: 0.3s;
+            opacity: 0.9;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .play-btn:hover {
+            transform: translate(-50%, -50%) scale(1.1);
+            background: white;
+        }
+
+        .activity-info {
+            padding: 20px;
+        }
+
+        .activity-info h3 {
+            color: #1e3c72;
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+        }
+
+        .activity-info p {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .activity-meta {
+            display: flex;
+            gap: 15px;
+            color: #888;
+            font-size: 0.85rem;
+        }
+
+        .activity-meta i {
+            color: #ffd700;
+            margin-right: 5px;
+        }
+
+        .activity-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #ffd700;
+            color: #1e3c72;
+            padding: 5px 15px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.8rem;
+            z-index: 2;
+        }
+
+        /* Video Modal */
+        .video-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            z-index: 10001;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .video-modal-content {
+            position: relative;
+            width: 90%;
+            max-width: 800px;
+        }
+
+        .video-modal video {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .close-video {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .close-video:hover {
+            color: #ffd700;
+            transform: rotate(90deg);
+        }
+
+        /* ===== GALLERY SECTION ===== */
+        .gallery-section { 
+            margin: 60px 0; 
+        }
+        
+        .gallery-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 20px; 
+            margin-top: 30px; 
+        }
+        
+        .gallery-item { 
+            background: white; 
+            border-radius: 15px; 
+            overflow: hidden; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08); 
+            transition: 0.3s; 
+            border: 1px solid #eee;
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .gallery-item:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 20px 40px rgba(30, 60, 114, 0.15); 
+            border-color: #ffd700;
+        }
+        
+        .gallery-item img { 
+            width: 100%; 
+            height: 220px; 
+            object-fit: cover; 
+            display: block; 
+            transition: transform 0.5s; 
+        }
+        
+        .gallery-item:hover img { transform: scale(1.05); }
+        
+        .gallery-item .caption { 
+            padding: 15px; 
+            text-align: center; 
+            font-weight: 600; 
+            color: #1e3c72; 
+            background: white; 
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(30, 60, 114, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay i {
+            color: white;
+            font-size: 2.5rem;
+            transform: scale(0.5);
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover .gallery-overlay i {
+            transform: scale(1);
+        }
+
+        /* ===== CONTACT ===== */
+        .contact-section {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white; 
+            padding: 50px 0; 
+            border-radius: 20px; 
+            margin: 50px 0; 
+        }
+        .contact-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+            gap: 25px; 
+            text-align: center; 
+        }
+        .contact-item { 
+            padding: 10px;
+            transition: 0.3s;
+        }
+        .contact-item:hover {
+            transform: translateY(-5px);
+        }
+        .contact-item i { 
+            font-size: 2.2rem; 
+            margin-bottom: 12px; 
+            color: #ffd700; 
+        }
+        .contact-item h3 { 
+            margin-bottom: 8px; 
+            font-size: 1.2rem; 
+        }
+        .contact-item a { 
+            color: white; 
+            text-decoration: none; 
+            border-bottom: 1px dotted rgba(255,255,255,0.5);
+            font-size: 0.95rem;
+            transition: 0.3s;
+        }
+        .contact-item a:hover { 
+            color: #ffd700; 
+            border-bottom-color: #ffd700;
+        }
+
+        /* ===== FOOTER ===== */
+        footer { 
+            text-align: center; 
+            padding: 30px 0; 
+            border-top: 2px solid #ffd700; 
+            color: #666; 
+            background: white;
+        }
+
+        /* ===== MODAL ===== */
+        .modal {
+            display: none; 
+            position: fixed; 
+            z-index: 10000; 
+            left: 0; 
+            top: 0; 
+            width: 100%; 
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            justify-content: center; 
+            align-items: center;
+            padding: 20px;
+        }
+        .modal-content {
+            background: white; 
+            width: 100%; 
+            max-width: 600px;
+            border-radius: 20px; 
+            overflow: hidden;
+            position: relative; 
+            animation: slideIn 0.3s ease;
+            border: 3px solid #ffd700;
+        }
+        @keyframes slideIn { 
+            from {transform: translateY(-50px); opacity: 0;} 
+            to {transform: translateY(0); opacity: 1;} 
+        }
+        
+        .modal-header {
+            background: #1e3c72; 
+            color: white;
+            padding: 15px 20px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+        }
+        .close-modal { 
+            color: white; 
+            font-size: 2rem; 
+            cursor: pointer; 
+            transition: 0.3s;
+            line-height: 1;
+        }
+        .close-modal:hover { 
+            color: #ffd700; 
+            transform: rotate(90deg); 
+        }
+        
+        .modal-body { 
+            padding: 25px; 
+            display: flex; 
+            gap: 25px; 
+            flex-wrap: wrap; 
+        }
+        .modal-img { 
+            width: 120px; 
+            height: 120px; 
+            border-radius: 50%; 
+            object-fit: cover; 
+            border: 4px solid #ffd700;
+            margin: 0 auto;
+        }
+        .modal-details { 
+            flex: 1; 
+            min-width: 250px;
+        }
+        .modal-details h2 { 
+            color: #1e3c72; 
+            margin-bottom: 5px; 
+            font-size: 1.5rem;
+        }
+        .modal-details h4 { 
+            color: #2a5298; 
+            margin-bottom: 10px; 
+            font-weight: 500;
+        }
+        .modal-details p { 
+            margin-bottom: 8px; 
+            color: #555; 
+            font-size: 0.95rem;
+        }
+        .qualification-tag { 
+            background: #fff3c9; 
+            color: #1e3c72; 
+            padding: 4px 10px; 
+            border-radius: 20px; 
+            font-size: 0.8rem; 
+            font-weight: 600; 
+            display: inline-block; 
+            margin-bottom: 12px; 
+        }
+
+        /* ===== BACK TO TOP BUTTON ===== */
+        .back-to-top {
+            position: fixed; 
+            bottom: 25px; 
+            right: 25px;
+            background: #1e3c72; 
+            color: white;
+            width: 45px; 
+            height: 45px; 
+            border-radius: 50%;
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            font-size: 1.3rem; 
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            opacity: 0; 
+            visibility: hidden; 
+            transition: 0.3s;
+            z-index: 9998; 
+            border: 2px solid #ffd700;
+        }
+        .back-to-top.show { 
+            opacity: 1; 
+            visibility: visible; 
+        }
+        .back-to-top:hover { 
+            background: #2a5298; 
+            transform: translateY(-5px); 
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            body { padding-top: 60px; }
+            
+            .nav-bar { height: 60px; }
+            
+            header h1 { font-size: 2.2rem; }
+            header .gujarati { font-size: 1.5rem; }
+            
+            .nav-container {
+                padding: 0 10px;
+            }
+            
+            .nav-links {
+                gap: 2px;
+            }
+            
+            .nav-links a {
+                padding: 6px 10px;
+                font-size: 0.85rem;
+            }
+            
+            .nav-links a i {
+                font-size: 0.85rem;
+            }
+            
+            .nav-logo span {
+                font-size: 1rem;
+            }
+            
+            .nav-logo span small {
+                font-size: 0.7rem;
+            }
+            
+            .nav-logo i {
+                width: 35px;
+                height: 35px;
+                font-size: 1.5rem;
+            }
+            
+            .modal-body { 
+                flex-direction: column; 
+                align-items: center; 
+                text-align: center; 
+            }
+            .modal-img { width: 100px; height: 100px; }
+            .map-header { flex-direction: column; gap: 15px; }
+            .info-grid { margin: 20px 0; }
+            .activities-tabs { gap: 10px; }
+            .tab-btn { padding: 8px 20px; font-size: 0.9rem; }
+        }
+        
+        @media (max-width: 480px) {
+            .nav-links a span {
+                display: none;
+            }
+            
+            .nav-links a {
+                padding: 8px 12px;
+            }
+            
+            .nav-links a i {
+                font-size: 1.1rem;
+                margin: 0;
+            }
+            
+            .faculty-card { min-width: 160px; width: 160px; }
+            .faculty-img-wrapper { height: 160px; }
+            .faculty-info h3 { font-size: 0.9rem; }
+            .faculty-info p { font-size: 0.75rem; }
+            .section-title { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- FIXED NAVBAR -->
+    <div class="nav-bar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-school"></i>
+                <span>Nilraj <small>School</small></span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="active"><i class="fas fa-home"></i> <span>Home</span></a>
+                <a href="#faculty"><i class="fas fa-chalkboard-teacher"></i> <span>Faculty</span></a>
+                <a href="#activities"><i class="fas fa-running"></i> <span>Activities</span></a>
+                <a href="#gallery"><i class="fas fa-images"></i> <span>Gallery</span></a>
+                <a href="#contact" class="nav-contact"><i class="fas fa-phone-alt"></i> <span>Contact</span></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-content">
+            <h1>NILRAJ SCHOOL</h1>
+            <div class="gujarati">નીલરાજ સ્કૂલ</div>
+            <p class="header-badge">
+                <i class="fas fa-star"></i> CBSE & Gujarati Medium <i class="fas fa-star"></i>
+            </p>
+            <div class="live-status" id="liveStatus">
+                <span class="pulse" id="statusPulse"></span>
+                <span id="statusText">Checking...</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- INFO GRID -->
+        <div class="info-grid" id="home">
+            <div class="info-card">
+                <i class="fas fa-school"></i>
+                <h3>Established</h3>
+                <p>Since 2005</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-users"></i>
+                <h3>Students</h3>
+                <p>500+ Happy Students</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <h3>Teachers</h3>
+                <p>25+ Experienced</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-award"></i>
+                <h3>Excellence</h3>
+                <p>15+ Years</p>
+            </div>
+        </div>
+
+        <!-- TIMING SECTION -->
+        <div class="timing-section" id="timing">
+            <h2 class="section-title">School Timings</h2>
+            <div class="timing-grid">
+                <div class="timing-item" id="weekday">
+                    <div class="day">Mon - Fri</div>
+                    <div class="time">6:45 AM - 1:00 PM</div>
+                </div>
+                <div class="timing-item" id="saturday">
+                    <div class="day">Saturday</div>
+                    <div class="time">7:00 AM - 1:00 PM</div>
+                </div>
+                <div class="timing-item" id="sunday">
+                    <div class="day">Sunday</div>
+                    <div class="time">Closed</div>
+                </div>
+                <div class="timing-item">
+                    <div class="day">Status</div>
+                    <div class="time"><span id="statusBadge">Loading...</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAP SECTION -->
+        <div class="map-section">
+            <div class="map-header">
+                <h3><i class="fas fa-map-marker-alt"></i> Find Us</h3>
+                <a href="https://goo.gl/maps/example" target="_blank" class="map-btn">
+                    <i class="fas fa-external-link-alt"></i> Open Maps
+                </a>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118286.5!2d70.78!3d22.27!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3959b5696f6e9b5d%3A0xba884575eb41a507!2snilraj%20SCHOOL!5e0!3m2!1sen!2sin!4v1709736000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+
+        <!-- FACULTY SECTION (12 TEACHERS) -->
+        <div class="faculty-section" id="faculty">
+            <h2 class="section-title">Our Expert Faculty (12+)</h2>
+            <div class="faculty-scroll-container">
+                <!-- Teacher 1 -->
+                <div class="faculty-card" onclick="openModal('Dr. Rajesh Patel', 'Principal', 'M.Sc., Ph.D.', '20 Years', 'A visionary leader with 20+ years in education, focusing on academic excellence and moral values.', 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400" alt="Principal">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Dr. Rajesh Patel</h3>
+                        <p>Principal</p>
+                    </div>
+                </div>
+
+                <!-- Teacher 2 -->
+                <div class="faculty-card" onclick="openModal('Mrs. Priya Sharma', 'Science HOD', 'M.Sc., B.Ed.', '12 Years', 'Expert in Physics and Chemistry with innovative teaching methods.', 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400" alt="Science Teacher">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Mrs. Priya Sharma</h3>
+                        <p>Science HOD</p>
+                    </div>
+                </div>
+
+                <!-- Teacher 3 -->
+                <div class="faculty-card" onclick="openModal('Mr. Amit Joshi', 'Mathematics', 'M.Sc., B.Ed.', '10 Years', 'Makes Mathematics fun and easy for students of all standards.', 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400" alt="Math Teacher">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Mr. Amit Joshi</h3>
+                        <p>Mathematics</p>
+                    </div>
+                </div>
+
+                <!-- Teacher 4 -->
+                <div class="faculty-card" onclick="openModal('Mrs. Anjali Mehta', 'English', 'M.A., B.Ed.', '8 Years', 'Specializes in communication skills and literature.', 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400" alt="English Teacher">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Mrs. Anjali Mehta</h3>
+                        <p>English</p>
+                    </div>
+                </div>
+
+                <!-- Teacher 5 -->
+                <div class="faculty-card" onclick="openModal('Mr. Suresh Gohel', 'Physical Education', 'M.P.Ed.', '15 Years', 'Expert in sports training and student fitness.', 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400" alt="PE Teacher">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Mr. Suresh Gohel</h3>
+                        <p>Physical Education</p>
+                    </div>
+                </div>
+
+                <!-- Teacher 6 -->
+                <div class="faculty-card" onclick="openModal('Mrs. Kavita Desai', 'Hindi', 'M.A., B.Ed.', '9 Years', 'Passionate about teaching Hindi literature and grammar.', 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400" alt="Hindi Teacher">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Mrs. Kavita Desai</h3>
+                        <p>Hindi</p>
+                    </div>
+                </div>
+
+                <!-- Teacher 7 -->
+                <div class="faculty-card" onclick="openModal('Mr. Rakesh Shah', 'Social Studies', 'M.A., B.Ed.', '11 Years', 'Makes history and geography come alive with stories.', 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" alt="Social Studies Teacher">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Mr. Rakesh Shah</h3>
+                        <p>Social Studies</p>
+                    </div>
+                </div>
+
+                <!-- Teacher 8 -->
+                <div class="faculty-card" onclick="openModal('Mrs. Neha Gupta', 'Computer Science', 'M.C.A.', '7 Years', 'Teaches coding and computer skills with practical approach.', 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400" alt="Computer Teacher">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Mrs. Neha Gupta</h3>
+                        <p>Computer Science</p>
+                    </div>
+                </div>
+
+                <!-- Teacher 9 -->
+                <div class="faculty-card" onclick="openModal('Mr. Dilip Parmar', 'Sanskrit', 'M.A., B.Ed.', '13 Years', 'Expert in Sanskrit grammar and ancient texts.', 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=400" alt="Sanskrit Teacher">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Mr. Dilip Parmar</h3>
+                        <p>Sanskrit</p>
+                    </div>
+                </div>
+
+                <!-- Teacher 10 -->
+                <div class="faculty-card" onclick="openModal('Mrs. Rashmi Bhatt', 'Biology', 'M.Sc., B.Ed.', '10 Years', 'Makes biology interesting with practical demonstrations.', 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400" alt="Biology Teacher">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Mrs. Rashmi Bhatt</h3>
+                        <p>Biology</p>
+                    </div>
+                </div>
+
+                <!-- Teacher 11 -->
+                <div class="faculty-card" onclick="openModal('Mr. Mahesh Trivedi', 'Chemistry', 'M.Sc., B.Ed.', '14 Years', 'Expert in organic chemistry and lab safety.', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Chemistry Teacher">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Mr. Mahesh Trivedi</h3>
+                        <p>Chemistry</p>
+                    </div>
+                </div>
+
+                <!-- Teacher 12 -->
+                <div class="faculty-card" onclick="openModal('Mrs. Jyoti Dave', 'Art & Craft', 'B.F.A.', '8 Years', 'Nurtures creativity and artistic skills in students.', 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400')">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400" alt="Art Teacher">
+                        <div class="view-profile-overlay">
+                            <span class="view-profile-btn">View Profile</span>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Mrs. Jyoti Dave</h3>
+                        <p>Art & Craft</p>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-hint">
+                <i class="fas fa-arrow-left"></i> Scroll to see more teachers <i class="fas fa-arrow-right"></i>
+            </div>
+        </div>
+
+        <!-- ===== NEW ACTIVITIES SECTION WITH IMAGES & VIDEO ===== -->
+        <div class="activities-section" id="activities">
+            <h2 class="section-title">School Activities & Events</h2>
+            
+            <div class="activities-tabs">
+                <button class="tab-btn active" onclick="filterActivities('all')">All</button>
+                <button class="tab-btn" onclick="filterActivities('sports')">Sports</button>
+                <button class="tab-btn" onclick="filterActivities('cultural')">Cultural</button>
+                <button class="tab-btn" onclick="filterActivities('academic')">Academic</button>
+            </div>
+
+            <div class="activities-grid" id="activitiesGrid">
+                <!-- Sports Day - Image -->
+                <div class="activity-card" data-category="sports">
+                    <div class="activity-media">
+                        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500" alt="Sports Day">
+                        <div class="activity-badge">Sports</div>
+                    </div>
+                    <div class="activity-info">
+                        <h3>Annual Sports Day 2024</h3>
+                        <p>Students participating in various athletic events, relay races, and team sports.</p>
+                        <div class="activity-meta">
+                            <span><i class="fas fa-calendar"></i> Dec 15, 2024</span>
+                            <span><i class="fas fa-users"></i> 300+ Participants</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cultural Fest - Video (Demo) -->
+                <div class="activity-card" data-category="cultural">
+                    <div class="activity-media">
+                        <video poster="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=500">
+                            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="play-btn" onclick="playVideo(this)"><i class="fas fa-play"></i></div>
+                        <div class="activity-badge">Cultural</div>
+                    </div>
+                    <div class="activity-info">
+                        <h3>Cultural Fest 2024</h3>
+                        <p>Students showcasing traditional and modern dance performances at the annual cultural fest.</p>
+                        <div class="activity-meta">
+                            <span><i class="fas fa-calendar"></i> Nov 20, 2024</span>
+                            <span><i class="fas fa-clock"></i> 2:30 mins</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Science Exhibition - Image -->
+                <div class="activity-card" data-category="academic">
+                    <div class="activity-media">
+                        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=500" alt="Science Exhibition">
+                        <div class="activity-badge">Academic</div>
+                    </div>
+                    <div class="activity-info">
+                        <h3>Science Exhibition</h3>
+                        <p>Young scientists showcasing innovative projects and experiments.</p>
+                        <div class="activity-meta">
+                            <span><i class="fas fa-calendar"></i> Oct 10, 2024</span>
+                            <span><i class="fas fa-flask"></i> 45 Projects</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Yoga Day - Image -->
+                <div class="activity-card" data-category="sports">
+                    <div class="activity-media">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500" alt="Yoga Day">
+                        <div class="activity-badge">Sports</div>
+                    </div>
+                    <div class="activity-info">
+                        <h3>International Yoga Day</h3>
+                        <p>Students and teachers performing yoga asanas together on International Yoga Day.</p>
+                        <div class="activity-meta">
+                            <span><i class="fas fa-calendar"></i> Jun 21, 2024</span>
+                            <span><i class="fas fa-users"></i> 200+ Participants</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dance Competition - Video (Demo) -->
+                <div class="activity-card" data-category="cultural">
+                    <div class="activity-media">
+                        <video poster="https://images.unsplash.com/photo-1508700115892-45a05b52b5a1?w=500">
+                            <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="play-btn" onclick="playVideo(this)"><i class="fas fa-play"></i></div>
+                        <div class="activity-badge">Cultural</div>
+                    </div>
+                    <div class="activity-info">
+                        <h3>Inter-School Dance Competition</h3>
+                        <p>Our students won first prize at the regional inter-school dance competition.</p>
+                        <div class="activity-meta">
+                            <span><i class="fas fa-calendar"></i> Sep 5, 2024</span>
+                            <span><i class="fas fa-trophy"></i> 1st Prize</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Robotics Workshop - Image -->
+                <div class="activity-card" data-category="academic">
+                    <div class="activity-media">
+                        <img src="https://images.unsplash.com/photo-1561144257-e32e8efc6c4f?w=500" alt="Robotics Workshop">
+                        <div class="activity-badge">Academic</div>
+                    </div>
+                    <div class="activity-info">
+                        <h3>Robotics Workshop</h3>
+                        <p>Hands-on learning experience with robotics and coding for students.</p>
+                        <div class="activity-meta">
+                            <span><i class="fas fa-calendar"></i> Aug 18, 2024</span>
+                            <span><i class="fas fa-robot"></i> 60 Students</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- STANDARDS -->
+        <div class="standards-section">
+            <h2 class="section-title">Classes We Offer</h2>
+            <div class="standards-grid">
+                <div class="standard-card"><div class="std-number">1-5</div><div class="std-label">Primary</div></div>
+                <div class="standard-card"><div class="std-number">6-8</div><div class="std-label">Middle</div></div>
+                <div class="standard-card"><div class="std-number">9-10</div><div class="std-label">Secondary</div></div>
+                <div class="standard-card"><div class="std-number">11-12</div><div class="std-label">Science</div></div>
+                <div class="standard-card"><div class="std-number">11-12</div><div class="std-label">Commerce</div></div>
+                <div class="standard-card"><div class="std-number">CBSE</div><div class="std-label">Curriculum</div></div>
+                <div class="standard-card"><div class="std-number">GSEB</div><div class="std-label">Gujarat Board</div></div>
+            </div>
+        </div>
+
+        <!-- GALLERY SECTION -->
+        <div class="gallery-section" id="gallery">
+            <h2 class="section-title">Photo Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=500" alt="Graduation">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="caption">Graduation Day</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500" alt="Classroom">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="caption">Smart Classroom</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=500" alt="Library">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="caption">School Library</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=500" alt="Computer Lab">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="caption">Computer Lab</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="contact-section" id="contact">
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Call Us</h3>
+                    <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p><a href="mailto:info@nilrajschool.edu.in">info@nilrajschool.edu.in</a></p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Address</h3>
+                    <p>Rajkot, Gujarat</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 nilraj SCHOOL. All Rights Reserved.</p>
+    </footer>
+
+    <!-- MODAL FOR TEACHER DETAIL -->
+    <div class="modal" id="teacherModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Teacher Profile</h3>
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <img src="" alt="Teacher" class="modal-img" id="modalImg">
+                <div class="modal-details">
+                    <h2 id="modalName">Name</h2>
+                    <h4 id="modalRole">Role</h4>
+                    <span class="qualification-tag" id="modalQual">Qualification</span>
+                    <p><i class="fas fa-clock"></i> Experience: <span id="modalExp">0 Years</span></p>
+                    <p id="modalDesc">Description</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIDEO MODAL -->
+    <div class="video-modal" id="videoModal" onclick="closeVideoModal()">
+        <div class="video-modal-content">
+            <span class="close-video" onclick="closeVideoModal()">&times;</span>
+            <video id="modalVideo" controls>
+                <source src="" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <div class="back-to-top" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script>
+        // School Status Logic
+        function checkSchoolStatus() {
+            const now = new Date();
+            const day = now.getDay();
+            const hours = now.getHours();
+            const minutes = now.getMinutes();
+            const time = hours * 60 + minutes;
+            
+            let isOpen = false;
+            let msg = "";
+
+            if (day >= 1 && day <= 5) {
+                if (time >= 405 && time < 780) isOpen = true; // 6:45 AM to 1:00 PM
+            }
+            else if (day === 6) {
+                if (time >= 420 && time < 780) isOpen = true; // 7:00 AM to 1:00 PM
+            }
+
+            if (isOpen) {
+                msg = '<span class="status-open"><i class="fas fa-circle"></i> Open Now</span>';
+            } else {
+                msg = '<span class="status-closed"><i class="fas fa-circle"></i> Closed</span>';
+            }
+
+            document.getElementById('statusBadge').innerHTML = msg;
+            document.getElementById('statusText').textContent = isOpen ? "Open Now" : "Closed";
+            document.getElementById('statusPulse').style.background = isOpen ? "#166534" : "#991b1b";
+            
+            document.querySelectorAll('.timing-item').forEach(el => el.classList.remove('current-day'));
+            if (day === 0) document.getElementById('sunday').classList.add('current-day');
+            else if (day === 6) document.getElementById('saturday').classList.add('current-day');
+            else document.getElementById('weekday').classList.add('current-day');
+        }
+
+        checkSchoolStatus();
+        setInterval(checkSchoolStatus, 60000);
+
+        // Modal Functions
+        function openModal(name, role, qual, exp, desc, imgUrl) {
+            document.getElementById('modalName').textContent = name;
+            document.getElementById('modalRole').textContent = role;
+            document.getElementById('modalQual').textContent = qual;
+            document.getElementById('modalExp').textContent = exp;
+            document.getElementById('modalDesc').textContent = desc;
+            document.getElementById('modalImg').src = imgUrl;
+            document.getElementById('teacherModal').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            document.getElementById('teacherModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('teacherModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+
+        // Video Play Function
+        function playVideo(btn) {
+            const videoCard = btn.closest('.activity-card');
+            const video = videoCard.querySelector('video');
+            const videoSrc = video.querySelector('source').src;
+            
+            const modalVideo = document.getElementById('modalVideo');
+            modalVideo.querySelector('source').src = videoSrc;
+            modalVideo.load();
+            
+            document.getElementById('videoModal').style.display = 'flex';
+            modalVideo.play();
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeVideoModal() {
+            const modal = document.getElementById('videoModal');
+            const video = document.getElementById('modalVideo');
+            video.pause();
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Filter Activities
+        function filterActivities(category) {
+            const cards = document.querySelectorAll('.activity-card');
+            const tabs = document.querySelectorAll('.tab-btn');
+            
+            tabs.forEach(tab => {
+                if (tab.textContent.toLowerCase().includes(category)) {
+                    tab.classList.add('active');
+                } else {
+                    tab.classList.remove('active');
+                }
+            });
+            
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Back to Top
+        const backToTopBtn = document.querySelector('.back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Smooth scrolling for nav links
+        document.querySelectorAll('.nav-links a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 80;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+                    
+                    document.querySelectorAll('.nav-links a').forEach(link => link.classList.remove('active'));
+                    this.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
